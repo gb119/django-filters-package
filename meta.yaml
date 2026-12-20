@@ -1,5 +1,5 @@
 {% set name = "django-filter" %}
-{% set version = "23.2" %}
+{% set version = "26.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/django-filter-{{ version }}.tar.gz
-  sha256: 2fe15f78108475eda525692813205fa6f9e8c1caf1ae65daa5862d403c6dbf00
+  sha256: fd5cc83995fbe9f5f07fb5dcda16fde0f04de1ecf8ef82628b6c0ec921b751af
 
 build:
   noarch: python
